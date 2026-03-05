@@ -1,10 +1,6 @@
 # WhatsApp-Catalog-System
 A lightweight product catalog platform for businesses that sell through WhatsApp. Many small retailers, especially electronics shops, manage sales through chat where products are shared manually and information gets buried in conversations. This system organizes products into a simple catalog customers can browse and inquire about via WhatsApp.
 
-
-
-# WhatsApp Catalog System
-
 ![Node.js](https://img.shields.io/badge/Node.js-Backend-green)
 ![Express](https://img.shields.io/badge/Express-API-lightgrey)
 ![MongoDB](https://img.shields.io/badge/MongoDB-Database-green)
